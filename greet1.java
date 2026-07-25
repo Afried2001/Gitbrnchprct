@@ -1,5 +1,5 @@
 public class greet1{
 	public static void main (String[] args){
-		System.out.println("Its saturday");
+		System.out.println("Tomorrow is sunday");
 	}
 }
